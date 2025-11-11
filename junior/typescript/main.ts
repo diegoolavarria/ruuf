@@ -104,14 +104,12 @@ function calculatePanels(
   // const normalFit = basicFitInArea(smallWidth, smallHeight, roofWidth, roofHeight);
   // const rotatedFit = basicFitInArea(smallHeight, smallWidth, roofWidth, roofHeight);
 
-  // console.log("Paneles en orientación normal: ", normalFit);
-  // console.log("Paneles en orientación rotada: ", rotatedFit);
-  
+  // return Math.max(normalFit, rotatedFit);
+
   // Probar conteos con mezcla de rotaciones
   const mixed1 = mixedFitInArea(smallWidth, smallHeight, smallHeight, smallWidth, roofWidth, roofHeight);
   const mixed2 = mixedFitInArea(smallHeight, smallWidth, smallWidth, smallHeight, roofWidth, roofHeight);
   
-  // Retornar el conteo máximo
   return Math.max(mixed1, mixed2);
 }
 

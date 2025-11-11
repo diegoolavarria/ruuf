@@ -17,11 +17,37 @@ npm install
 npm start
 ```
 
+La solución en TypeScript muestra una solución que considera la posibilidad de rotar los paneles para poder optimizar el uso del área disponible en el techo.
+
+La solución considera dos orientaciones iniciales de los paneles para calcular cuántos podrían caber, y posteriormente usar tanto el ancho como el alto del área restante del techo para determinar si caben más paneles con una rotación de 90º grados.
+
+Para ambas orientaciones, sigue los siguientes pasos:
+
+1. Se calcula cuántos paneles caben en el área, y se guarda este valor como valor inicial.
+2. Si queda ancho restante, rotar las dimensiones de los paneles y calcular cuántos cabrían.
+3. Si queda alto restante, usar las nuevas dimensiones de los paneles y calcular cuántos cabrían.
+4. Considerando que puede haber ancho o alto restante, se retorna el valor inicial + la cantidad de paneles que caben en el alto o ancho restante correspondiente.
+
+Como se hace el cálculo dos veces, cada uno según la orientación aplicada a los paneles, se retorna como solución la cantidad mayor.
+
 ### Opción 2: Solución en Python
 ```bash
 cd python
 python3 main.py
 ```
+
+La solución en Python es la misma que la usada en TypeScript. Muestra una solución que considera la posibilidad de rotar los paneles para poder optimizar el uso del área disponible en el techo.
+
+La solución considera dos orientaciones iniciales de los paneles para calcular cuántos podrían caber, y posteriormente usar tanto el ancho como el alto del área restante del techo para determinar si caben más paneles con una rotación de 90º grados.
+
+Para ambas orientaciones, sigue los siguientes pasos:
+
+1. Se calcula cuántos paneles caben en el área, y se guarda este valor como valor inicial.
+2. Si queda ancho restante, rotar las dimensiones de los paneles y calcular cuántos cabrían.
+3. Si queda alto restante, usar las nuevas dimensiones de los paneles y calcular cuántos cabrían.
+4. Considerando que puede haber ancho o alto restante, se retorna el valor inicial + la cantidad de paneles que caben en el alto o ancho restante correspondiente.
+
+Como se hace el cálculo dos veces, cada uno según la orientación aplicada a los paneles, se retorna como solución la cantidad mayor.
 
 ## ✅ Casos de Prueba
 
@@ -34,29 +60,4 @@ Tu solución debe pasar los siguientes casos de prueba:
 
 ## 📝 Tu Solución
 
-Deja acá el link a tu video explicando tu solución con tus palabras
-
----
-
-## 💰 Bonus (Opcional)
-
-Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
-
-### Bonus Implementado
-*[Indica cuál bonus implementaste: Opción 1 (techo triangular) o Opción 2 (rectángulos superpuestos)]*
-
-
-
-
-### Explicación del Bonus
-*[Explica cómo adaptaste tu algoritmo para resolver el bonus]*
-
-
-
-
----
-
-## 🤔 Supuestos y Decisiones
-
-*[Si tuviste que tomar algún supuesto o decisión de diseño, explícalo aquí]*
-
+https://youtu.be/558GwZk7C1s
